@@ -1,0 +1,498 @@
+{
+  "judul": "Hadiah Giveaway",
+  "suasana": "sunyi",
+  "tokoh_utama": "A 22-year-old Indonesian woman with long wavy black hair, wearing a loose gray t-shirt.",
+  "part": [
+    {
+      "pertanyaan": "Kalian sering ikut giveaway? Pernah dapat hadiah aneh?",
+      "caption": "Jangan pernah asal tag teman di giveaway misterius... Hadiah ini malah membawa teror ke kamarku! #HadiahGiveaway #CeritaHoror",
+      "hashtag": [
+        "#ceritahoror",
+        "#animasihoror",
+        "#giveaway",
+        "#creepy"
+      ],
+      "adegan": [
+        {
+          "narasi": "Jangan pernah iseng ikutan giveaway dari akun misterius yang pengikutnya nol.",
+          "gambar": "Close-up of a smartphone screen displaying a mysterious social media profile with zero followers and zero following, dim lighting in a bedroom.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "detak"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Aku menemukan akun aneh itu saat lagi asyik scroll media sosial malam-malam.",
+          "gambar": "An Indonesian young woman lying on a bed in a dark bedroom illuminated only by her phone screen light.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_down",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Postingannya cuma satu, yaitu foto boneka kain tua berambut benang hitam kusam.",
+          "gambar": "A close-up view of an antique creepily weathered rag doll with messy black thread hair sitting alone in darkness.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Karena iseng dan mengira bercanda, aku langsung tinggalkan komentar di postingan itu.",
+          "gambar": "Fingers typing a comment on a smartphone touchscreen, dimly lit cozy Indonesian bedroom background.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "bawah",
+          "dialog": null
+        },
+        {
+          "narasi": "Anehnya, sore berikutnya ada paket kardus lusuh tiba di teras rumahku.",
+          "gambar": "An Indonesian woman opening the front door of her house, finding an unmarked battered cardboard box on the porch.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_down",
+          "efek": [],
+          "suara": [
+            "pintu"
+          ],
+          "fokus": "bawah",
+          "dialog": null
+        },
+        {
+          "narasi": "Kurir itu bilang bingung, \"Mbak, paket ini aneh banget nggak ada resinya.\"",
+          "gambar": "A delivery man in uniform standing near the porch gate, pointing at the box with a confused look.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_left",
+          "efek": [],
+          "suara": [],
+          "fokus": "kiri",
+          "dialog": {
+            "siapa": "orang",
+            "kelamin": "pria"
+          }
+        },
+        {
+          "narasi": "Begitu kardus kubuka, ternyata isinya boneka kayu dan kain persis di foto.",
+          "gambar": "Close-up of hands opening a cardboard box, revealing an eerie old cloth doll with black yarn hair inside.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Aku meletakkan boneka itu di atas meja kamar untuk mengambil foto story.",
+          "gambar": "The old doll sits on a wooden desk. On the wall behind the doll, a faint creepy shadow of a small child's hand is visible.",
+          "tokoh": false,
+          "petunjuk": true,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Ponselku bergetar pelan menandakan foto story tersebut sudah berhasil terunggah sempurna.",
+          "gambar": "A smartphone held in hand showing social media story upload confirmation, bedroom setting.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_up",
+          "efek": [],
+          "suara": [
+            "getar_hp"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Namun jantungku serasa berhenti saat memeriksa kembali hasil foto di layar ponsel.",
+          "gambar": "Close-up of the woman's face reacting in sudden shock while staring at her phone screen.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "kaget"
+          ],
+          "suara": [
+            "detak"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Di foto story, mata boneka itu melirik tajam ke arah kamera ponselku.",
+          "gambar": "Smartphone screen display showing the photo story where the old doll's eyes are turned unnaturally sideways pointing straight at the camera.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Padahal ketika kulihat langsung, mata boneka itu tetap menatap lurus ke depan.",
+          "gambar": "Real life view of the doll sitting on the desk, its glass eyes facing completely straight forward cold and motionless.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_out",
+          "efek": [
+            "flicker"
+          ],
+          "suara": [
+            "bisikan"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        }
+      ]
+    },
+    {
+      "pertanyaan": "Kalau kamu jadi aku, bonekanya kamu buang atau kembalikan?",
+      "caption": "Boneka ini bisa berpindah tempat sendiri... Dan foto yang diposting akun itu bikin merinding! #Part2 #HadiahGiveaway",
+      "hashtag": [
+        "#ceritahoror",
+        "#animasihoror",
+        "#teror",
+        "#viral"
+      ],
+      "adegan": [
+        {
+          "narasi": "Lanjutan... Setiap kali aku mengambil foto boneka itu, posisinya selalu berubah sendiri.",
+          "gambar": "Multiple camera frames of the doll sitting in different spots on the bedroom floor in dim lighting.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "pan_right",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Semakin sering difoto, posisi boneka itu semakin bergeser mendekati pintu kamarku.",
+          "gambar": "The old doll sitting right in front of the closed wooden bedroom door inside the dimly lit room.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "langkah"
+          ],
+          "fokus": "bawah",
+          "dialog": null
+        },
+        {
+          "narasi": "Karena ketakutan, aku memutuskan mengunci boneka itu di dalam gudang belakang.",
+          "gambar": "The Indonesian woman placing the eerie doll inside a dusty dark storage room and locking the door.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_left",
+          "efek": [],
+          "suara": [
+            "pintu"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Malamnya, suara ganjil seperti gesekan kain terdengar dari arah luar kamar.",
+          "gambar": "Dark quiet house hallway at night, gloomy light coming through small window frames.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "pan_right",
+          "efek": [],
+          "suara": [
+            "bisikan"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Aku memberanikan diri membuka pintu dan mengintip ke arah lorong rumah.",
+          "gambar": "The young woman peeking through a crack in her bedroom door into the dark empty hallway.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "pintu"
+          ],
+          "fokus": "kiri",
+          "dialog": null
+        },
+        {
+          "narasi": "Keadaan rumah sangat hening, hanya ada kipas angin yang berputar pelan.",
+          "gambar": "A standing fan slowly oscillating in the dark living room, casting moving shadows on walls.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "pan_left",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Karena mengantuk, aku langsung kembali tidur dan mengunci pintu kamar rapat-rapat.",
+          "gambar": "The woman sleeping under blankets in her bed. In the dark glass window above her bed, a shadowy face with glowing pale eyes reflects clearly.",
+          "tokoh": true,
+          "petunjuk": true,
+          "gerak": "zoom_out",
+          "efek": [],
+          "suara": [],
+          "fokus": "atas",
+          "dialog": null
+        },
+        {
+          "narasi": "Pagi harinya, aku sangat terkejut menemukan boneka itu sudah duduk di meja.",
+          "gambar": "Morning light in bedroom, the eerie doll sits neatly on the desk facing the bed, terrifying the woman.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "kaget"
+          ],
+          "suara": [
+            "detak"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Ponselku bergetar menayangkan notifikasi dari akun giveaway misterius yang kemarin.",
+          "gambar": "Hand holding phone displaying social media notification popup on screen in close up.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "getar_hp"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Akun itu baru saja mengunggah foto baru di linimasa media sosial mereka.",
+          "gambar": "Close up of phone screen showing a newly published social media post grid.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Foto itu memperlihatkan diriku yang sedang tertidur lelap di atas kasur tadi malam.",
+          "gambar": "Phone screen showing a photo taken from dark bedside angle of the woman sleeping soundly on her bed.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "cctv"
+          ],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Di bawah foto itu tertulis kalimat singkat, \"Pemenang minggu ini adalah kamu.\"",
+          "gambar": "Close-up of text caption on social media post reading 'Pemenang minggu ini adalah kamu' with dark eerie lighting.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "flicker"
+          ],
+          "suara": [
+            "bisikan"
+          ],
+          "fokus": "bawah",
+          "dialog": {
+            "siapa": "orang",
+            "kelamin": "pria"
+          }
+        }
+      ]
+    },
+    {
+      "pertanyaan": "Kira-kira siapa sosok di balik akun giveaway itu? Coba tebak di komen!",
+      "caption": "Misteri pemenang terdahulu dan boneka baru... Hati-hati memilih giveaway! #Part3 #Tamat #HadiahGiveaway",
+      "hashtag": [
+        "#ceritahoror",
+        "#animasihoror",
+        "#twist",
+        "#misteri"
+      ],
+      "adegan": [
+        {
+          "narasi": "Lanjutan... Foto diriku yang sedang tertidur lelap diambil tepat dari samping kasurku.",
+          "gambar": "Angle looking down at the bed from right beside the mattress, sinister shadows looming near the bed edge.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_down",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Panik luar biasa, aku langsung menelusuri komentar di postingan lama akun itu.",
+          "gambar": "The woman frantically scrolling through comment section of the social media page on her phone.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "shake"
+          ],
+          "suara": [
+            "detak"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Aku mendapati ada tiga akun lain yang pernah memenangkan hadiah boneka serupa.",
+          "gambar": "Screen showing three different tagged user profile handles who won previous giveaways.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Penasaran, aku mencoba membuka satu per satu profil para pemenang giveaway tersebut.",
+          "gambar": "Browsing an inactive social media profile showing old photos posted many months ago.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "pan_right",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Bulu kudukku berdiri saat melihat semua akun itu berhenti posting sejak menerima hadiah.",
+          "gambar": "Close up of user profile grid showing last post date from over a year ago, motionless grid.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "bisikan"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Bahkan ada keluarga pemenang yang menuliskan kabar kehilangan anak di kolom komentar.",
+          "gambar": "A comment on social media written by a distressed family member searching for their missing child.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "bawah",
+          "dialog": null
+        },
+        {
+          "narasi": "Aku bergegas melempar boneka busuk itu ke tempat sampah di luar rumah.",
+          "gambar": "The woman throwing the creepy doll into a large trash bin outside her gate at dusk.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_down",
+          "efek": [],
+          "suara": [
+            "pukulan"
+          ],
+          "fokus": "bawah",
+          "dialog": null
+        },
+        {
+          "narasi": "Tapi tadi malam, ponselku bergetar menerima notifikasi postingan terbaru akun tersebut.",
+          "gambar": "Smartphone resting on nightstand vibrating with a new dark notification light.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "getar_hp"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Akun giveaway itu baru saja membuka undian baru untuk minggu ini.",
+          "gambar": "Phone screen displaying a new giveaway post. In the dark room background of the phone screen image, a tall slender pale creature is standing in a dark hallway corridor.",
+          "tokoh": false,
+          "petunjuk": true,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Hadiah yang dipajang adalah boneka kain baru dengan rambut hitam bergelombang.",
+          "gambar": "Detailed shot of a newly crafted doll on display with long black wavy hair, freshly stitched.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Rambut di boneka baru itu persis seperti potongan rambut kepalaku sendiri.",
+          "gambar": "Extreme close-up of the doll's hair texture matching exactly the woman's long wavy black hair.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "flicker"
+          ],
+          "suara": [
+            "detak"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Jadi, berhati-hatilah kalau ada akun misterius yang tiba-tiba menawari hadiah gratis.",
+          "gambar": "The woman standing near her bedroom window looking terrified at her smartphone screen in complete darkness.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_out",
+          "efek": [
+            "kabut"
+          ],
+          "suara": [
+            "bisikan"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        }
+      ]
+    }
+  ],
+  "tema": "konsep: Hadiah Giveaway"
+}
