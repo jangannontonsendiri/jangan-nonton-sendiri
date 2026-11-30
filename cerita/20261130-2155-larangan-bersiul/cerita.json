@@ -1,0 +1,498 @@
+{
+  "judul": "Larangan Bersiul",
+  "suasana": "jangkrik",
+  "tokoh_utama": "A 21-year-old Indonesian male student with short black hair, wearing a dark navy hoodie over a white t-shirt and jeans.",
+  "part": [
+    {
+      "pertanyaan": "Yang pernah KKN, desa kalian punya larangan aneh juga? Cerita di komen.",
+      "caption": "Jangan pernah anggap sepele larangan sesepuh desa saat KKN! Berani bersiul setelah maghrib?",
+      "hashtag": [
+        "#ceritahoror",
+        "#kknmistis",
+        "#laranganbersiul",
+        "#kisahnyata",
+        "#urbanlegend"
+      ],
+      "adegan": [
+        {
+          "narasi": "Kepala desa KKN kami memberi tiga aturan paling aneh selama di desa ini.",
+          "gambar": "An elderly Indonesian village head in traditional batik shirt sitting inside a dimly lit wooden room, looking serious while pointing his finger.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "\"Jangan menyapa penjemur kain di sungai, dan jangan pernah menghitung anggota setelah gelap.\"",
+          "gambar": "Close-up of the elderly village head's stern, weathered face speaking under warm kerosene lamp lighting.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "pan_down",
+          "efek": [
+            "flicker"
+          ],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": {
+            "siapa": "orang",
+            "kelamin": "pria"
+          }
+        },
+        {
+          "narasi": "Tapi larangan paling membingungkan adalah larangan bersiul setelah azan maghrib berkumandang.",
+          "gambar": "View of a quiet rural Indonesian village path at twilight dusk with orange dusk light fading into dark shadows.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_right",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Dimas, teman sekelompokku, justru menganggap semua larangan tua itu cuma takhayul konyol.",
+          "gambar": "A 21-year-old Indonesian male student named Dimas with short messy hair, wearing a red jacket, smirking arrogance on his face.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Petang itu, kami berdua berjalan pulang melewati rimbunnya hutan bambu pinggir desa.",
+          "gambar": "The main character and Dimas walking along a narrow dirt path flanked by dense, towering bamboo thickets under a gloomy twilight sky.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_left",
+          "efek": [],
+          "suara": [
+            "langkah"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Tanpa alasan, Dimas menyalakan rokok dan mulai bersiul santai mengiringi langkahnya.",
+          "gambar": "Close-up of Dimas puckering his lips to whistle while carrying a lit cigarette, strolling casually along the dark path.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Aku memukul bahunya dan berbisik, \"Dim, ingat pesan pak kades tadi sore.\"",
+          "gambar": "The main character grabbing Dimas's shoulder with a panicked look, whispering closely into his ear.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "bisikan"
+          ],
+          "fokus": "kiri",
+          "dialog": {
+            "siapa": "orang",
+            "kelamin": "pria"
+          }
+        },
+        {
+          "narasi": "Dimas cuma tertawa pelan, \"Santai bro, zaman gini masih percaya mitos lokal.\"",
+          "gambar": "Dimas waving his hand dismissively while laughing, unbothered by the warning.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "pan_right",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": {
+            "siapa": "orang",
+            "kelamin": "pria"
+          }
+        },
+        {
+          "narasi": "Suara jangkrik tiba-tiba mati total saat angin dingin berembus menembus celah pohon.",
+          "gambar": "Bamboo leaves swaying violently in sudden wind darkness, deep ominous shadows enveloping the forest path.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_out",
+          "efek": [
+            "flicker"
+          ],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Aku menarik tangan Dimas agar mempercepat langkah menuju posko KKN kami.",
+          "gambar": "The main character dragging Dimas quickly along the dark bamboo path. Deep between the dark bamboo stems in the background, a pale white faceless head is faintly visible peering out.",
+          "tokoh": true,
+          "petunjuk": true,
+          "gerak": "pan_left",
+          "efek": [],
+          "suara": [
+            "langkah"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Dari kegelapan hutan bambu, nada siulan yang persis sama terdengar membalas kami.",
+          "gambar": "Extreme close-up of the main character turning around in terror towards pitch black bamboo bushes, eyes wide open in sheer shock.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "kaget",
+            "shake"
+          ],
+          "suara": [
+            "detak"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        }
+      ]
+    },
+    {
+      "pertanyaan": "Coba hitung orang di foto kelompok tadi. Ada berapa?",
+      "caption": "Jangan pernah menghitung jumlah anggota kelompok setelah gelap... Akibat melanggar pantangan desa!",
+      "hashtag": [
+        "#ceritahoror",
+        "#kknmalam",
+        "#mistis",
+        "#malamjumat",
+        "#hororindonesia"
+      ],
+      "adegan": [
+        {
+          "narasi": "Lanjutan. Kami lari tunggang-langgang menembus kegelapan malam menuju rumah posko KKN.",
+          "gambar": "Two young male students sprinting in panic down a dark rural village lane toward a modest illuminated house.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_right",
+          "efek": [],
+          "suara": [
+            "langkah"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Di dalam posko, kami duduk melingkar berusaha menenangkan napas yang kian sesak.",
+          "gambar": "A group of young Indonesian college students sitting tightly on the living room floor of an old wooden house under a single dim bulb.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_out",
+          "efek": [],
+          "suara": [],
+          "fokus": "bawah",
+          "dialog": null
+        },
+        {
+          "narasi": "Aku sempat mengecek foto bersama kelompok kami yang baru dipajang di dinding.",
+          "gambar": "The main character looking up at a framed photo hanging on the wooden wall inside the living room.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Jam dinding berdetik, menunjukkan pukul dua malam saat Dimas tertidur di tikar.",
+          "gambar": "An old round wall clock displaying 2:00 AM hanging above Dimas lying asleep on a woven floor mat.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "pan_down",
+          "efek": [],
+          "suara": [
+            "detak"
+          ],
+          "fokus": "atas",
+          "dialog": null
+        },
+        {
+          "narasi": "Tiba-tiba nada siulan seram tadi sore keluar melengking dari mulut Dimas terpejam.",
+          "gambar": "Close-up of sleeping Dimas with wide open whistling lips despite being fast asleep with closed eyes, skin pale.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "flicker"
+          ],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Kami semua panik hebat dan langsung berkumpul rapat di sudut remang ruangan.",
+          "gambar": "The group of students huddling together in terror against the corner of the room, staring at Dimas in horror.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "shake"
+          ],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Dalam ketakutan membara, salah satu teman wanita kami mendadak menghitung jumlah orang.",
+          "gambar": "A young female student pointing her trembling finger around the room, counting heads with a pale face.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "pan_right",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Suaranya gemetar hebat saat menyebut angka, \"Satu, dua, tiga, empat, lima...\"",
+          "gambar": "Close-up of the female student's terrified mouth speaking while tears swell in her eyes.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "bisikan"
+          ],
+          "fokus": "tengah",
+          "dialog": {
+            "siapa": "orang",
+            "kelamin": "wanita"
+          }
+        },
+        {
+          "narasi": "Aku menatap sekeliling ruangan yang hanya diterangi satu lampu teras kedip-kedip.",
+          "gambar": "Wide shot of the dimly lit room. On the wooden wall behind the group, the framed photo shows 9 clear human silhouettes, but one silhouette has a completely blacked-out face shadow.",
+          "tokoh": true,
+          "petunjuk": true,
+          "gerak": "pan_left",
+          "efek": [
+            "flicker"
+          ],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Seharusnya kami cuma berdelapan orang, tapi hitungan terus berjalan melewati batas.",
+          "gambar": "The main character staring at a tall, dark, unmoving shadowy figure standing quietly in the corner among the students.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "detak"
+          ],
+          "fokus": "kanan",
+          "dialog": null
+        },
+        {
+          "narasi": "Hitungan kami berhenti tepat di angka sembilan, dan tak ada yang kenal sosok kesembilan.",
+          "gambar": "Extreme close-up of a bizarre, pitch-black human-like entity standing among them with glowing empty white eyes looking directly at the camera.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "kaget",
+            "shake"
+          ],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        }
+      ]
+    },
+    {
+      "pertanyaan": "Menurutmu, ke mana sosok Dimas yang asli sebenarnya pergi?",
+      "caption": "Akhir dari teror larangan bersiul KKN... Siapa sebenarnya yang ikut pulang ke rumah?",
+      "hashtag": [
+        "#ceritahoror",
+        "#kkn",
+        "#endingmistis",
+        "#twisthoror",
+        "#urbanlegendindonesia"
+      ],
+      "adegan": [
+        {
+          "narasi": "Pintu posko digedor kencang dari luar sebelum kepala desa melangkah masuk tergesa.",
+          "gambar": "The front wooden door of the posko slamming open violently as the village head steps inside with a lantern.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_right",
+          "efek": [
+            "shake"
+          ],
+          "suara": [
+            "pintu",
+            "ketukan"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Pak Kades menatap kami tajam lalu berteriak, \"Kalian sudah melanggar larangan desa!\"",
+          "gambar": "Close-up of Pak Kades shouting in anger and fear, his eyes wide under flickering orange lantern light.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "flicker"
+          ],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": {
+            "siapa": "orang",
+            "kelamin": "pria"
+          }
+        },
+        {
+          "narasi": "Beliau langsung menyuruh kami semua berdiri berjejer rapi di tengah ruangan.",
+          "gambar": "The students standing in a straight line in the middle of the dark room, trembling with fear.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_left",
+          "efek": [],
+          "suara": [
+            "langkah"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Pak Kades berbisik tegas, \"Tutup mata kalian rapat-rapat dan jangan ada yang membuka.\"",
+          "gambar": "The main character closing eyes tightly, brow furrowed in extreme anxiety and tension.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "bisikan"
+          ],
+          "fokus": "tengah",
+          "dialog": {
+            "siapa": "orang",
+            "kelamin": "pria"
+          }
+        },
+        {
+          "narasi": "\"Yang bukan dari kalian akan pergi dengan sendirinya dari ruangan ini.\"",
+          "gambar": "Pak Kades holding an old wooden rosary chant bead, standing before the line of blindfolded/eyes-closed students.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": {
+            "siapa": "orang",
+            "kelamin": "pria"
+          }
+        },
+        {
+          "narasi": "Suasana mendadak menjadi sangat dingin, diiringi suara langkah kaki melintas pelan.",
+          "gambar": "Dark, eerie atmosphere inside the room with thick misty air floating near the floor as faint footstep shadows move.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_down",
+          "efek": [
+            "kabut"
+          ],
+          "suara": [
+            "langkah"
+          ],
+          "fokus": "bawah",
+          "dialog": null
+        },
+        {
+          "narasi": "Hawa busuk berembus tepat di depan mukaku, disertai desah napas berat menakutkan.",
+          "gambar": "Close-up of the main character keeping eyes squeezed shut while cold misty breath touches his face.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "bisikan"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Pak Kades akhirnya memberi aba-aba pelan, \"Buka mata kalian sekarang juga.\"",
+          "gambar": "Pak Kades lowering his hand, signaling the students to open their eyes inside the dim house.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_out",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": {
+            "siapa": "orang",
+            "kelamin": "pria"
+          }
+        },
+        {
+          "narasi": "Kami perlahan membuka mata dan menghitung ulang, jumlah kami kembali delapan orang.",
+          "gambar": "The students opening their eyes and looking around. Outside the window behind Pak Kades, a dark silhouette identical to Dimas is seen walking away into the dark bamboo forest.",
+          "tokoh": true,
+          "petunjuk": true,
+          "gerak": "pan_right",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Kami merasa lega luar biasa dan bisa menyelesaikan masa KKN hingga pulang.",
+          "gambar": "Students packing their bags into a travel van outside the posko during daylight, smiling with relief.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_out",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Tapi Dimas yang pulang bersama kami tidak pernah bersiul lagi selamanya.",
+          "gambar": "Dimas sitting inside the car staring blankly out the window with emotionless, hollow eyes.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Bahkan saat ditanya di mobil, dia sama sekali tidak ingat nama ibunya sendiri.",
+          "gambar": "Close-up of Dimas's pale, vacant face turning slowly toward the camera with an unnatural, eerie flat smile.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "kaget"
+          ],
+          "suara": [
+            "detak"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        }
+      ]
+    }
+  ],
+  "tema": "konsep: Larangan Bersiul"
+}
