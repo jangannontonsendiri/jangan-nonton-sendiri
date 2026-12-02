@@ -1,0 +1,529 @@
+{
+  "judul": "Tetangga Penyapa Subuh",
+  "suasana": "sunyi",
+  "tokoh_utama": "A 25-year-old Indonesian man with short black hair, wearing a dark blue casual jacket and dark jeans.",
+  "part": [
+    {
+      "pertanyaan": "Kalau ada 'tetangga' begini, kalian bakal tetap nyapa balik nggak?",
+      "caption": "Ternyata bapak ramah yang selalu menyapa tiap subuh menyimpan rahasia mengerikan. Jangan abaikan pesan tetanggamu!",
+      "hashtag": [
+        "#ceritahoror",
+        "#tetangga",
+        "#misteri",
+        "#kisahnyata",
+        "#shorts"
+      ],
+      "adegan": [
+        {
+          "narasi": "Setiap subuh, bapak tua di rumah sebelah selalu menyapaku, \"Berangkat, Mas?\"",
+          "gambar": "An elderly pale Indonesian man in traditional batik shirt standing behind a rusty iron fence at dawn, waving friendly.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "bisikan"
+          ],
+          "fokus": "tengah",
+          "dialog": {
+            "siapa": "hantu",
+            "kelamin": "pria"
+          }
+        },
+        {
+          "narasi": "Rumah itu padahal sudah tiga tahun kosong dan terbengkalai tanpa penghuni.",
+          "gambar": "An abandoned overgrown suburban Indonesian house with dark broken windows and peeling wall paint next door.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "pan_right",
+          "efek": [
+            "flicker"
+          ],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Pak RT pernah bilang tidak ada orang yang tinggal di sana lagi.",
+          "gambar": "An elderly neighborhood leader in official uniform talking seriously to the young protagonist outside on a narrow street.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_left",
+          "efek": [],
+          "suara": [],
+          "fokus": "kiri",
+          "dialog": null
+        },
+        {
+          "narasi": "Tapi karena bapak itu ramah, aku tetap menjawab sapaannya setiap pagi.",
+          "gambar": "The old man standing near fence illuminated by bright street lamp, but his figure casts no shadow on the wet pavement.",
+          "tokoh": true,
+          "petunjuk": true,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "langkah"
+          ],
+          "fokus": "bawah",
+          "dialog": null
+        },
+        {
+          "narasi": "Pagi itu terasa beda, lampu teras rumahnya kedip-kedip saat aku memanaskan motor.",
+          "gambar": "Close-up of a motorbike front light shining in the dim morning air, porch light flickering weirdly in background.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "flicker"
+          ],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Bapak itu berjalan mendekat ke pagar dengan wajah sangat pucat dan dingin.",
+          "gambar": "Extreme close up of the old man's pale emotionless face staring directly at camera through fence bars.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "kabut"
+          ],
+          "suara": [
+            "langkah"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Suara bisikannya terdengar serak di telingaku, \"Jangan berangkat hari ini, Mas.\"",
+          "gambar": "The creepy old man pressing his face against the iron fence, opening his mouth to whisper intently.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "shake"
+          ],
+          "suara": [
+            "bisikan"
+          ],
+          "fokus": "atas",
+          "dialog": {
+            "siapa": "hantu",
+            "kelamin": "pria"
+          }
+        },
+        {
+          "narasi": "Aku merinding hebat, tapi ada janji rapat penting di kantor pagi ini.",
+          "gambar": "Protagonist clutching his jacket collar in fear, sweating while looking uncertainly at his wrist watch.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_up",
+          "efek": [],
+          "suara": [
+            "detak"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Aku mengabaikan pesan aneh itu dan langsung menarik gas motorku pergi.",
+          "gambar": "Rear view of protagonist riding a black automatic motorbike accelerating down a narrow quiet alleyway.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_out",
+          "efek": [],
+          "suara": [],
+          "fokus": "bawah",
+          "dialog": null
+        },
+        {
+          "narasi": "Baru keluar gang, hp di kantong jaket bergetar karena pesan masuk.",
+          "gambar": "Close up of protagonist reaching hand into his dark blue jacket pocket while steering motorbike with one hand.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "getar_hp"
+          ],
+          "fokus": "kanan",
+          "dialog": null
+        },
+        {
+          "narasi": "Aku mendadak mengerem mendadak saat lampu merah menyala di depan jalan.",
+          "gambar": "Motorbike tire skidding sharply on asphalt right in front of a red traffic light at an intersection.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_down",
+          "efek": [
+            "shake"
+          ],
+          "suara": [],
+          "fokus": "bawah",
+          "dialog": null
+        },
+        {
+          "narasi": "Sebuah truk besar melaju kencang dari samping dengan rem blong menyambar motorku.",
+          "gambar": "A massive speeding cargo truck barreling dangerously close past the protagonist's motorbike, blowing dust everywhere.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "shake",
+            "kaget"
+          ],
+          "suara": [
+            "pukulan"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        }
+      ]
+    },
+    {
+      "pertanyaan": "Menurut kalian, maksud 'besok kamu yang jaga' itu apa?",
+      "caption": "Peringatannya selalu menyelamatkanku dari maut, sampai keluarga baru pindah dan kebocoran rahasia gudang.",
+      "hashtag": [
+        "#ceritahoror",
+        "#misteri",
+        "#tetangga",
+        "#viral",
+        "#shorts"
+      ],
+      "adegan": [
+        {
+          "narasi": "Lanjutan kemarin. Sejak selamat dari kecelakaan fatal, aku mulai mendengarkan peringatan bapak itu.",
+          "gambar": "Protagonist sitting thoughtfully on his porch, looking respectfully toward the empty neighbor house.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Petunjuknya selalu terbukti benar, dari menghindari kecelakaan sampai musibah jalanan lainnya.",
+          "gambar": "Protagonist stopping his motorbike just in time before a fallen giant tree branch blocking a rainy road.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_right",
+          "efek": [
+            "hujan"
+          ],
+          "suara": [],
+          "fokus": "kiri",
+          "dialog": null
+        },
+        {
+          "narasi": "Setiap subuh aku selalu menantikan sapaan ramah dari pagar rumah sebelah.",
+          "gambar": "Protagonist standing outside near his fence at dawn smiling towards the neighboring yard.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_out",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Namun suasana berubah saat keluarga baru pindah menyewa rumah tua tersebut.",
+          "gambar": "A moving truck parked in front of the neighbor house, workers carrying cardboard boxes inside.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "pan_left",
+          "efek": [],
+          "suara": [
+            "langkah"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Sejak ada penghuni baru, bapak tua penyapa subuh itu mendadak berhenti muncul.",
+          "gambar": "The empty fence line at dawn with no one standing behind it, bathed in dim morning fog.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "kabut"
+          ],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Suasana rumah sebelah jadi ramai, tapi ada aroma busuk dari arah gudang.",
+          "gambar": "Exterior of a old wooden storage shed in the backyard of the neighbor house surrounded by high grass.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Suatu sore saat menyapu daun gugur, anak kecil keluarga baru mendekatiku.",
+          "gambar": "A 6-year-old pale Indonesian boy in yellow t-shirt walking slowly towards protagonist near property line.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_right",
+          "efek": [],
+          "suara": [
+            "langkah"
+          ],
+          "fokus": "kanan",
+          "dialog": null
+        },
+        {
+          "narasi": "Anak itu tersenyum aneh sambil menunjuk ke celah gudang belakang rumahnya.",
+          "gambar": "The little boy pointing his small finger towards the dark wooden shed. Deep inside the gap of the shed door, a pair of glowing hollow eyes is faintly visible.",
+          "tokoh": false,
+          "petunjuk": true,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Aku merinding melihat pintu gudang kayu tua itu sedikit terbuka sendiri.",
+          "gambar": "Close up of rusty padlock hanging on a dark wooden door creaking open slightly into pitch blackness.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "flicker"
+          ],
+          "suara": [
+            "pintu"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Anak kecil itu memegang ujung jaketku dengan tangannya yang terasa sangat dingin.",
+          "gambar": "Close-up of small pale child hand tightly gripping the edge of protagonist's dark blue jacket.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_down",
+          "efek": [],
+          "suara": [],
+          "fokus": "bawah",
+          "dialog": null
+        },
+        {
+          "narasi": "Wajahnya polos, lalu berbisik pelan membocorkan pesan dari dalam gudang tua.",
+          "gambar": "Close up face of the little boy staring creepy with wide unblinking eyes while whispering.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "bisikan"
+          ],
+          "fokus": "atas",
+          "dialog": null
+        },
+        {
+          "narasi": "Anak itu berkata padaku, \"Om, kakek yang di gudang bilang Om jangan pulang malam ini.\"",
+          "gambar": "Extremely spooky close up of the child's face leaning up to protagonist's ear under dim evening sky.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "kaget"
+          ],
+          "suara": [
+            "bisikan"
+          ],
+          "fokus": "tengah",
+          "dialog": {
+            "siapa": "orang",
+            "kelamin": "pria"
+          }
+        }
+      ]
+    },
+    {
+      "pertanyaan": "Kira-kira apa yang bakal terjadi sama aku besok subuh?",
+      "caption": "Nyawaku selamat dari pembunuhan sadis, tapi imbalan yang diminta tetangga gaibku sangat mengerikan!",
+      "hashtag": [
+        "#ceritahoror",
+        "#twist",
+        "#misteri",
+        "#ending",
+        "#shorts"
+      ],
+      "adegan": [
+        {
+          "narasi": "Lanjutan kemarin. Memperingati ucapan anak kecil itu, aku memilih menginap di kantor.",
+          "gambar": "Protagonist sitting alone at an empty dimly lit office desk late at night looking exhausted.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Sepanjang malam pikiranku tidak tenang, mengawasi notifikasi kamera CCTV lewat ponsel.",
+          "gambar": "Close up of protagonist staring intently at smartphone screen showing live camera feed of his dark house hallway.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "cctv"
+          ],
+          "suara": [
+            "getar_hp"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Pagi hari saat pulang, warga kampung sudah berkerumun ramai di depan rumahku.",
+          "gambar": "Crowd of angry Indonesian villagers gathering around the protagonist's front yard in morning light.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_left",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Pak RT langsung menghampiriku dengan muka pucat dan napas terengah-engah.",
+          "gambar": "Pak RT running towards protagonist with panicked terrified expression holding his hand out.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "langkah"
+          ],
+          "fokus": "kiri",
+          "dialog": null
+        },
+        {
+          "narasi": "Ternyata rumahku baru saja digerebek warga karena laporan tetangga sebelah rumah.",
+          "gambar": "Villagers forcing open protagonist's front wooden door with two police officers standing by.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "pintu"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Seorang maling sadis tertangkap basah sedang bersembunyi di bawah kasur kamarku.",
+          "gambar": "Police dragging out a violent burglar in black mask and dirty clothes from inside the bedroom.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_out",
+          "efek": [],
+          "suara": [
+            "pukulan"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Maling itu mengacungkan pisau tajam, menunggu kedatanganku sepanjang malam di dalam kamar.",
+          "gambar": "A sharp bloody knife lying dropped on bedroom floor near bed frame. Under the dark bed gap, a long ghostly pale arm with clawed fingers is visible touching the floor.",
+          "tokoh": false,
+          "petunjuk": true,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "bawah",
+          "dialog": null
+        },
+        {
+          "narasi": "Tubuhku gemetaran membayangkan apa yang terjadi jika aku nekat pulang semalam.",
+          "gambar": "Protagonist covering his mouth in pure shock and horror, trembling violently while standing outdoors.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "shake"
+          ],
+          "suara": [
+            "detak"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Subuh berikutnya, aku berdiri di depan pagar gudang rumah sebelah tempat asal suara.",
+          "gambar": "Protagonist standing respectfully alone at dawn in front of the gloomy overgrown shed in neighbor's back yard.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_up",
+          "efek": [
+            "kabut"
+          ],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Dengan tulus, aku berbisik pelan ke arah gudang gelap itu, \"Makasih, Pak.\"",
+          "gambar": "Protagonist bowing head slightly towards the dark wooden shed doorway, whispering softly.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "bisikan"
+          ],
+          "fokus": "tengah",
+          "dialog": {
+            "siapa": "orang",
+            "kelamin": "pria"
+          }
+        },
+        {
+          "narasi": "Bulu kudukku berdiri saat pintu gudang tua bergerak terbuka dengan sendirinya.",
+          "gambar": "The dark weathered door of the shed slowly swinging open into total abyssal blackness.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "flicker"
+          ],
+          "suara": [
+            "pintu"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Dari kegelapan gudang terdengar jawaban pelan, \"Sama-sama, tapi besok kamu yang jaga.\"",
+          "gambar": "Terrifying silhouette of a ghostly old figure emerging partially from darkness inside shed with glowing eyes.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "kaget"
+          ],
+          "suara": [
+            "bisikan"
+          ],
+          "fokus": "tengah",
+          "dialog": {
+            "siapa": "hantu",
+            "kelamin": "pria"
+          }
+        }
+      ]
+    }
+  ],
+  "tema": "konsep: Tetangga Penyapa Subuh"
+}
