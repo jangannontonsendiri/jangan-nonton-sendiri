@@ -1,0 +1,455 @@
+{
+  "judul": "Fotokopi Jam Dua",
+  "suasana": "sunyi",
+  "tokoh_utama": "A 22-year-old Indonesian young man with short neat black hair, wearing a bright red polo shirt uniform.",
+  "part": [
+    {
+      "pertanyaan": "Kalian pernah kerja shift malam sendirian? Paling seram di mana?",
+      "caption": "Misteri mesin fotokopi tua jam 2 pagi yang bikin merinding! #ceritahoror #fotokopijamdua",
+      "hashtag": [
+        "#ceritahoror",
+        "#misteri",
+        "#shiftmalam",
+        "#creepy"
+      ],
+      "adegan": [
+        {
+          "narasi": "Aturan toko ini cuma satu: kalau jam dua pagi mesin fotokopi menyala, jangan dimatikan.",
+          "gambar": "A quiet copy shop at night with dim fluorescent light, large commercial photocopy machine in corner.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Toko fotokopi dua puluh empat jam ini sepi banget, cuma ada suara kipas berdecit.",
+          "gambar": "Young shopkeeper sitting behind counter in dark empty store, old electric fan spinning on side table.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_left",
+          "efek": [],
+          "suara": [
+            "detak"
+          ],
+          "fokus": "kiri",
+          "dialog": null
+        },
+        {
+          "narasi": "Aku memasang printer tua milikku di meja kasir untuk sekadar mencetak nota cadangan.",
+          "gambar": "Close-up of young shopkeeper placing a small old desktop printer next to the cash register.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Tepat jam dua pagi, lampu toko berkedip dan mesin fotokopi besar di sudut menyala sendiri.",
+          "gambar": "Large dark photocopier glowing brightly green in low light while ceiling fluorescent lights flicker.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "flicker"
+          ],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Bunyi mesin berdegung nyaring, mencetak satu lembar kertas hangat yang keluar perlahan.",
+          "gambar": "Close-up of printed paper emerging slowly from the photocopier paper output tray.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "bawah",
+          "dialog": null
+        },
+        {
+          "narasi": "Aku mendekat dan mengambil kertas itu. Isinya foto KTP hitam putih yang sangat buram.",
+          "gambar": "Shopkeeper holding paper showing a very blurry black and white ID card image.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "langkah"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Kertas kedua keluar. Kali ini fotonya lebih jelas, menampilkan wajah pria berseragam toko.",
+          "gambar": "Printed paper showing clearer photo of a man wearing the exact same red shop uniform.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "pan_down",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Aku menatap kaca mesin. Kertas ketiga mencetak nama pemilik KTP: nama lengkapku sendiri.",
+          "gambar": "Shopkeeper looking down at printed paper showing his own name, while glass flatbed scanner glass reflects a pale eerie silhouette standing right behind him.",
+          "tokoh": true,
+          "petunjuk": true,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "detak"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Jantungku berdebar kencang. Aku menekan tombol stop, tapi mesin terus mencetak lembaran kosong.",
+          "gambar": "Shopkeeper frantically pressing red stop button on glowing digital panel of the machine.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_right",
+          "efek": [
+            "shake"
+          ],
+          "suara": [
+            "detak"
+          ],
+          "fokus": "kanan",
+          "dialog": null
+        },
+        {
+          "narasi": "Karena panik, aku langsung mengecek layar monitor CCTV untuk melihat siapa yang menjahiliku.",
+          "gambar": "Shopkeeper staring intently at dark CCTV monitor displaying multiple camera angles of the store.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "langkah"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Di rekaman CCTV jam dua pagi, seseorang memakai seragam toko berdiri membelakangi kamera.",
+          "gambar": "Grainy CCTV footage screen showing a dark figure in red uniform standing motionless in front of photocopier at 02:00 AM.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "cctv",
+            "kaget"
+          ],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        }
+      ]
+    },
+    {
+      "pertanyaan": "Kalau kamu jadi aku, kamu baca lembaran berikutnya atau langsung resign?",
+      "caption": "Misteri berlanjut! Surat dari kelurahan dan pesan tersembunyi dari bos. #ceritahoror #part2",
+      "hashtag": [
+        "#ceritahoror",
+        "#hororindonesia",
+        "#misteriterkuak"
+      ],
+      "adegan": [
+        {
+          "narasi": "Lanjutan dari semalam, aku langsung memperlihatkan hasil cetakan itu ke pemilik toko.",
+          "gambar": "Shopkeeper showing stack of printed papers to an older male shop owner in small office.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_right",
+          "efek": [],
+          "suara": [],
+          "fokus": "kiri",
+          "dialog": null
+        },
+        {
+          "narasi": "Pemilik toko membaca kertas itu sambil menyalakan rokok dengan tangan yang kelihatan bergetar.",
+          "gambar": "Older shop owner holding smoking cigarette with visibly trembling fingers, looking terrified.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Malam berikutnya, aku kembali jaga shift malam sendirian sambil menahan ketakutan yang hebat.",
+          "gambar": "Shopkeeper sitting nervously behind register table under low yellow warm ambient lights.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_out",
+          "efek": [],
+          "suara": [
+            "detak"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Jam dua pagi tepat, mesin fotokopi itu kembali meraung dan mencetak selembar surat resmi.",
+          "gambar": "Photocopier printing out an official document paper with government header stamp.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "bawah",
+          "dialog": null
+        },
+        {
+          "narasi": "Aku memberanikan diri mengambilnya. Itu surat keterangan kelurahan dengan nama lengkapku di atasnya.",
+          "gambar": "Shopkeeper reading official government certificate paper stamped with red seal.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "langkah"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Tapi ada yang aneh. Tanggal lahir di surat itu ditulis mundur tiga puluh tahun lalu.",
+          "gambar": "Close up of birth date field on official paper showing an old year date from 30 years ago.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Tiba-tiba ponselku bergetar hebat. Sebuah pesan singkat masuk dari nomor pemilik toko.",
+          "gambar": "Shopkeeper looking at smartphone screen glowing in dark background, while pale gray hand is visible in darkness under copy machine table.",
+          "tokoh": true,
+          "petunjuk": true,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "getar_hp"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Bos berbisik lewat telepon, \"Jangan sentuh mesin itu, aku sedang jalan ke toko.\"",
+          "gambar": "Shopkeeper holding phone to ear with wide frightened eyes inside dim copy shop.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "bisikan"
+          ],
+          "fokus": "tengah",
+          "dialog": {
+            "siapa": "orang",
+            "kelamin": "pria"
+          }
+        },
+        {
+          "narasi": "Beberapa menit kemudian, bos datang dengan muka sangat pucat dan langsung mematikan saklar utama.",
+          "gambar": "Older shop owner pulling down black main electrical breaker switch on wall hastily.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "pan_down",
+          "efek": [],
+          "suara": [
+            "pukulan"
+          ],
+          "fokus": "kanan",
+          "dialog": null
+        },
+        {
+          "narasi": "Dia menatap kertas surat kelurahan itu lama sekali sebelum akhirnya menatap mataku tajam.",
+          "gambar": "Older shop owner holding paper, staring wide-eyed directly into shopkeeper's eyes.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Bos berbisik gemetar, \"Itu tanggal lahir penjaga toko yang dulu, namanya sama denganmu.\"",
+          "gambar": "Close-up of shop owner's pale trembling face speaking in dim shadow background.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "kaget"
+          ],
+          "suara": [
+            "bisikan"
+          ],
+          "fokus": "tengah",
+          "dialog": {
+            "siapa": "orang",
+            "kelamin": "pria"
+          }
+        }
+      ]
+    },
+    {
+      "pertanyaan": "Menurut kalian, kenapa printer di rumahku bisa ikut mencetak jadwal itu?",
+      "caption": "Akhir dari teror jam 2 pagi. Shift ini ternyata tak pernah selesai! #ceritahoror #part3 #ending",
+      "hashtag": [
+        "#ceritahoror",
+        "#endingplot",
+        "#twist"
+      ],
+      "adegan": [
+        {
+          "narasi": "Lanjutan perkataan bos membuat dadaku sesak, apalagi saat dia menceritakan nasib penjaga lama.",
+          "gambar": "Shopkeeper clutching chest nervously listening to shop owner in shadowy room.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "detak"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Penjaga lama itu meninggal misterius di dalam toko saat sedang menjaga shift malam sendirian.",
+          "gambar": "Empty dark copy shop corner with an overturned chair beside glowing machine.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "pan_left",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Malam itu jadi malam terakhirku bekerja di toko fotokopi yang terasa semakin mencekam ini.",
+          "gambar": "Shopkeeper wearing backpack looking back at copy shop store front for the last time.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_out",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Tepat jam dua pagi, mesin fotokopi itu berbunyi kencang dan mencetak satu kertas terakhir.",
+          "gambar": "Photocopier machine top cover glowing violently while printing out final sheet.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Kertas itu berisi tabel jadwal jaga toko, dengan namaku tertulis di setiap kolomnya.",
+          "gambar": "Printed shift schedule grid document filled repeatedly with shopkeeper's full name in every row.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "pan_down",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Di bagian bawah lembaran itu, tertulis masa bertugasku berlaku terus sampai tahun 2056 nanti.",
+          "gambar": "Close-up of bottom of printed document showing bold text year 2056 printed clearly.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "bawah",
+          "dialog": null
+        },
+        {
+          "narasi": "Aku melempar kertas itu, mengambil tas, lalu lari keluar dan memutuskan langsung berhenti kerja.",
+          "gambar": "Shopkeeper running frantically out of store front door into dark night street.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_right",
+          "efek": [],
+          "suara": [
+            "pintu",
+            "langkah"
+          ],
+          "fokus": "kanan",
+          "dialog": null
+        },
+        {
+          "narasi": "Besoknya aku mengurung diri di kamar rumahku, merasa lega karena sudah terbebas dari sana.",
+          "gambar": "Young man sitting relieved on bed inside comfortable home bedroom, while outside window glass a dark shadow figure in store uniform stands lurking.",
+          "tokoh": true,
+          "petunjuk": true,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Malam harinya jam dua pas, aku terbangun karena mendengar suara dengungan yang sangat akrab.",
+          "gambar": "Young man waking up abruptly in bed at night, digital clock on wall showing 02:00 AM.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "detak"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Lampu kamarku berkedip-kedip. Printer tua yang kupercaya sudah mati di meja mendadak menyala sendiri.",
+          "gambar": "Small desktop printer on bedroom desk power button light turns bright green unexpectedly.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "flicker"
+          ],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Kertas perlahan keluar dari printerku. Aku sudah keluar kerjaan itu, tapi shiftku belum selesai.",
+          "gambar": "Close-up of bedroom printer printing schedule sheet while young man stares horrified from bed.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "kaget"
+          ],
+          "suara": [
+            "detak"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        }
+      ]
+    }
+  ],
+  "tema": "konsep: Fotokopi Jam Dua"
+}
