@@ -1,0 +1,509 @@
+{
+  "judul": "Panggilan Tiga Kali",
+  "suasana": "sunyi",
+  "tokoh_utama": "A 20-year-old Indonesian young man with short black hair, wearing a plain grey t-shirt and dark shorts, slim build, pale skin.",
+  "part": [
+    {
+      "pertanyaan": "Di daerah kalian ada pantangan soal dipanggil malam-malam juga?",
+      "caption": "Jangan pernah jawab panggilan ketiga saat tengah malam... akibatnya fatal. #PanggilanTigaKali #CeritaHoror",
+      "hashtag": [
+        "#ceritahoror",
+        "#hororindonesia",
+        "#kisahnyata",
+        "#urbanlegend"
+      ],
+      "adegan": [
+        {
+          "narasi": "Kata nenekku, kalau namamu dipanggil tiga kali jam dua malam, jangan pernah jawab yang ketiga.",
+          "gambar": "Close-up of an old wall clock showing 01:58 AM in a dimly lit bedroom. A 20-year-old Indonesian young man with short black hair lies on bed, holding a glowing smartphone.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "detak"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Malam itu jam dua kurang dua menit. Aku masih asyik main HP di dalam kamar.",
+          "gambar": "Wide shot of a small modest Indonesian bedroom at night, lit only by a bedside lamp and phone screen light. Kipas angin oscillating slowly.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_left",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Tepat jam dua malam, suasana rumah mendadak hening banget. Kipas angin bahkan terasa hening.",
+          "gambar": "The young man sitting up on the bed, looking toward the bedroom door with a puzzled expression. The room atmosphere is dark and eerie.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "flicker"
+          ],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Tiba-tiba dari arah ruang tamu, suara Ibuku memanggil, \"Bagus... kemari sebentar.\"",
+          "gambar": "Dark empty hallway of an Indonesian house viewed through a slightly open bedroom doorway. Pitch black living room background.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "bisikan"
+          ],
+          "fokus": "tengah",
+          "dialog": {
+            "siapa": "hantu",
+            "kelamin": "wanita"
+          }
+        },
+        {
+          "narasi": "Aku mengira Ibu baru pulang dari warung. Aku langsung beranjak mendekati pintu kamar.",
+          "gambar": "The young man walking towards the closed wooden bedroom door, extending his right hand toward the brass doorknob.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_right",
+          "efek": [],
+          "suara": [
+            "langkah"
+          ],
+          "fokus": "kanan",
+          "dialog": null
+        },
+        {
+          "narasi": "Baru memegang gagang pintu, panggilan kedua terdengar tepat di depan kamar.",
+          "gambar": "Close-up of the young man's hand touching the metal doorknob. His shadow on the wooden door looks tense.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Suara adikku memanggil pelan, \"Bagus, bukain pintunya dong, kebelet nih.\"",
+          "gambar": "Close-up shot of the gap underneath the closed bedroom door. In the dark gap outside, two pale unnaturally elongated feet are standing on tiptoes.",
+          "tokoh": false,
+          "petunjuk": true,
+          "gerak": "pan_down",
+          "efek": [],
+          "suara": [
+            "bisikan"
+          ],
+          "fokus": "bawah",
+          "dialog": {
+            "siapa": "hantu",
+            "kelamin": "pria"
+          }
+        },
+        {
+          "narasi": "Mulutku refleks mau menjawab. Tapi pesan nenek almarhum mendadak terngiang sangat jelas.",
+          "gambar": "The young man's face frozen in fear, eyes wide open, stopping his mouth from speaking. Shadowy moody lighting.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "detak"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Jangan pernah jawab panggilan ketiga. Aku langsung menarik tanganku dari gagang pintu.",
+          "gambar": "The young man quickly pulling his hand back from the door knob, stepping backward into the dark center of the room.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_out",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Jantungku berdebar kencang saat menyadari sesuatu yang sangat aneh.",
+          "gambar": "Medium shot of the young man backing up against his bed, sweating, staring intensely at the bedroom door.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "detak"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Tiba-tiba HP-ku di atas kasur berdering nyaring. Ada telepon masuk dari Ibu.",
+          "gambar": "A smartphone glowing bright blue on a dark bedsheet, displaying an incoming call screen with 'Ibu' written on top.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "getar_hp"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Suara Ibu panik di telepon, \"Bagus! Adikmu kecelakaan, Ibu di rumah sakit dari sore!\"",
+          "gambar": "Extreme close-up of the young man holding the phone to his ear, terrified face, eyes wide with horror as he realizes the house was empty.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "kaget"
+          ],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": {
+            "siapa": "orang",
+            "kelamin": "wanita"
+          }
+        }
+      ]
+    },
+    {
+      "pertanyaan": "Kalau suara nenekmu yang manggil, kamu jawab nggak?",
+      "caption": "Malam kedua aman... tapi malam ketiga, suara yang memanggil justru orang yang paling dipercaya. #PanggilanTigaKali #Part2",
+      "hashtag": [
+        "#ceritahoror",
+        "#hororindonesia",
+        "#seram",
+        "#hantu"
+      ],
+      "adegan": [
+        {
+          "narasi": "Rumah seharusnya kosong malam itu. Lalu siapa yang memanggilku dari balik pintu?",
+          "gambar": "The young man sitting huddled on his bed staring terrified at the bedroom door. Moody dark blue illumination.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_out",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Panggilan ketiga tidak datang malam itu. Aku gemetaran mengunci pintu sampai subuh.",
+          "gambar": "The young man locking the door deadbolt with trembling hands in the dark room.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "pintu"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Siang harinya, aku bergegas menyusul Ibu menjaga Adik di rumah sakit.",
+          "gambar": "Bright hospital corridor with clean light, the young man standing outside a hospital room door looking concerned.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_right",
+          "efek": [],
+          "suara": [
+            "langkah"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Malam kedua, aku pulang sendirian. Aku tidur dengan semua lampu rumah menyala.",
+          "gambar": "Exterior shot of a modest Indonesian suburban house at night, all interior windows glowing bright yellow.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_out",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Jam dua malam berlalu tanpa ada suara apapun. Aku mulai sedikit lega.",
+          "gambar": "The young man lying under blankets in his bright room looking at his phone clock showing 02:30 AM, feeling relieved.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_left",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Mungkin makhluk peniru suara itu sudah kapok dan pergi dari rumahku.",
+          "gambar": "The young man falling asleep peacefully on his pillow in the warm bedroom light.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Malam ketiga, Ibu dan Adik akhirnya pulang. Rumah kembali ramai seperti biasa.",
+          "gambar": "Indonesian living room at evening, mother placing a glass on the table while brother sits on sofa with leg bandage.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "pan_right",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Aku tidur nyenyak di kamar, merasa segalanya sudah kembali aman dan normal.",
+          "gambar": "The young man asleep on his bed. Outside the glass window behind his bed, a pale sinister face with glowing eyes is pressed flat against the glass, smiling creeping silent structure.",
+          "tokoh": true,
+          "petunjuk": true,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "kanan",
+          "dialog": null
+        },
+        {
+          "narasi": "Tepat jam dua malam, suhu kamar mendadak turun drastis dan sangat dingin.",
+          "gambar": "The young man waking up abruptly, shivering, frost-like condensation faintly visible on the window pane.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "kabut"
+          ],
+          "suara": [
+            "detak"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Dari sudut gelap kamar, terdengar bisikan lembut yang sangat halus dan akrab.",
+          "gambar": "A dark corner of the bedroom shrouded in pitch black shadow, low light creating terrifying atmosphere.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "bisikan"
+          ],
+          "fokus": "kiri",
+          "dialog": null
+        },
+        {
+          "narasi": "Itu jelas sekali suara Nenekku, yang padahal sudah meninggal dua tahun lalu.",
+          "gambar": "The young man sitting frozen on bed, eyes wide open in sheer terror, looking toward the dark bedroom corner.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Nenek berbisik sangat lembut, \"Ini Nenek nak, jawab ya, yang ini aman.\"",
+          "gambar": "In the shadow of the corner, a pale elderly ghostly figure's face with sunken eyes and wide unnatural smile faintly emerges.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "kaget"
+          ],
+          "suara": [
+            "bisikan"
+          ],
+          "fokus": "tengah",
+          "dialog": {
+            "siapa": "hantu",
+            "kelamin": "wanita"
+          }
+        }
+      ]
+    },
+    {
+      "pertanyaan": "Menurut kalian, apa yang akan terjadi pada Ibu setelah menjawabnya?",
+      "caption": "Bukan aku yang menjawab panggilan ketiga... tapi seseorang yang tak kutahu. #PanggilanTigaKali #Ending",
+      "hashtag": [
+        "#ceritahoror",
+        "#twist",
+        "#hororindonesia",
+        "#panggilantigakali"
+      ],
+      "adegan": [
+        {
+          "narasi": "Suara Nenek itu bikin merinding. Aku langsung menutup telingaku rapat-rapat.",
+          "gambar": "The young man covering his ears tightly with a pillow on bed, eyes shut tight in panic.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "shake"
+          ],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Aku mengurung diri di balik selimut sampai mendengar suara adzan subuh.",
+          "gambar": "Dark bedroom softly illuminated by early twilight morning rays filtered through curtain slits.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_up",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Pagi hari, aku keluar kamar dengan lega karena berhasil melewati malam.",
+          "gambar": "The young man opening his bedroom door and stepping out into the morning hallway, looking exhausted but relieved.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_right",
+          "efek": [],
+          "suara": [
+            "pintu"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Di meja makan, Ibu sedang duduk sendirian sambil memegang cangkir teh.",
+          "gambar": "An Indonesian mother sitting at a wooden kitchen dining table holding a tea cup, looking rigid and motionless.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Ibu menatapku heran, seolah ada sesuatu yang mengganjal pikirannya semalam.",
+          "gambar": "Medium shot of the mother turning her head slowly to look at her son with a blank pale face.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Suasana dapur terasa begitu canggung dan dingin tidak seperti biasanya.",
+          "gambar": "A dim kitchen scene with the mother sitting at the table. In the background shadow of hallway, a tall pitch-black silhouette with glowing white eyes stands silent watching them.",
+          "tokoh": false,
+          "petunjuk": true,
+          "gerak": "pan_left",
+          "efek": [],
+          "suara": [],
+          "fokus": "kiri",
+          "dialog": null
+        },
+        {
+          "narasi": "Ibu tiba-tiba bertanya, \"Semalam kamu manggil Ibu tiga kali, kenapa sih?\"",
+          "gambar": "Close-up of the mother's pale face asking the question with unnatural wide unblinking eyes.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": {
+            "siapa": "orang",
+            "kelamin": "wanita"
+          }
+        },
+        {
+          "narasi": "Jantungku serasa berhenti mendengarnya. Aku sama sekali tidak pernah memanggil Ibu.",
+          "gambar": "The young man standing frozen, horror returning instantly to his face, mouth slightly open.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "detak"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "\"Aku nggak ada manggil Ibu semalam, aku di kamar terus,\" jawabku gemetar.",
+          "gambar": "The young man taking a step back, gesturing with hands in disbelief and fear.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_right",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": {
+            "siapa": "orang",
+            "kelamin": "pria"
+          }
+        },
+        {
+          "narasi": "Wajah Ibu mendadak pucat pasi, matanya melotot menatap kosong ke arahku.",
+          "gambar": "Extreme close-up of the mother's face turning completely pale, eyes staring hollowly forward.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "flicker"
+          ],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Ibu berbisik dengan suara gemetar, \"Ibu tadi malam... jawab yang ketiga.\"",
+          "gambar": "Close-up of the mother's trembling mouth whispering the words, dark shadow creeping over her face.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "kaget"
+          ],
+          "suara": [
+            "bisikan"
+          ],
+          "fokus": "tengah",
+          "dialog": {
+            "siapa": "orang",
+            "kelamin": "wanita"
+          }
+        },
+        {
+          "narasi": "Tepat di belakang Ibu, sesosok bayangan hitam tinggi perlahan berdiri merayap.",
+          "gambar": "Behind the frozen mother, a terrifying tall dark shadowy entity with long spindly fingers slowly reaches over her shoulders from the darkness.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "kaget"
+          ],
+          "suara": [
+            "bisikan"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        }
+      ]
+    }
+  ],
+  "tema": "konsep: Panggilan Tiga Kali"
+}
