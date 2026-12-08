@@ -1,0 +1,519 @@
+{
+  "judul": "Pulpen Ukir Toilet Lantai Tiga",
+  "suasana": "sunyi",
+  "tokoh_utama": "A 17-year-old Indonesian male high school student, short messy black hair, wearing a white short-sleeved school uniform shirt with a navy blue tie and grey school trousers, thin build, anxious expression.",
+  "part": [
+    {
+      "pertanyaan": "Pernahkah kamu menemukan barang misterius yang tidak boleh kamu ambil?",
+      "caption": "Jangan pernah bertukar barang di toilet lantai tiga kalau tidak mau bernasib sama!",
+      "hashtag": [
+        "#ceritahoror",
+        "#hororindonesia",
+        "#toileteram",
+        "#kisahnyata"
+      ],
+      "adegan": [
+        {
+          "narasi": "Jangan pernah menjawab permintaan barang dari celah bawah bilik toilet lantai tiga.",
+          "gambar": "A gloomy third-floor school restroom corridor with old tiled walls and locked wooden cubicle doors, bathed in eerie green emergency light.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "pan_right",
+          "efek": [
+            "flicker"
+          ],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Sore itu aku terpaksa naik ke toilet lantai tiga untuk mencari bukuku yang hilang.",
+          "gambar": "A high school boy in white uniform walking anxiously along a dimly lit third-floor hallway towards the restroom door.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "langkah"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Di meja wastafel, aku menemukan sebuah pulpen kayu antik berukiran aneh tergeletak sendirian.",
+          "gambar": "Close-up of a dusty marble bathroom sink counter with an antique carved wooden pen sitting on it. In the shadowed background gap of the dirty window frame, a pair of pale glowing eyes peers silently from the darkness.",
+          "tokoh": false,
+          "petunjuk": true,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Tanpa berpikir panjang, aku mengambilnya lalu menukarnya dengan pulpen merah berukir namaku.",
+          "gambar": "A high school boy's hands swapping an antique wooden pen with a red plastic ballpoint pen engraved with RIAN on the counter.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "bawah",
+          "dialog": null
+        },
+        {
+          "narasi": "Tiba-tiba pintu bilik paling ujung terhempas terbuka dan tertutup sendiri dengan sangat keras.",
+          "gambar": "A wooden toilet stall door swinging wildly open and shutting hard in an empty dirty restroom.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_out",
+          "efek": [
+            "shake"
+          ],
+          "suara": [
+            "pintu"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Dengan gemetar, aku melangkah mendekat untuk memastikan apakah ada orang di dalam bilik.",
+          "gambar": "A high school boy nervously walking towards the dark gap of a toilet cubicle door, sweating profusely.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_left",
+          "efek": [],
+          "suara": [
+            "langkah"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Bilik itu ternyata kosong melompong, hanya ada kran air yang terus mendesis pelan.",
+          "gambar": "Inside a dark dilapidated toilet cubicle, completely empty except for a leaking metal faucet with running dirty water.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "kabut"
+          ],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Saat aku berbalik, terdengar suara ketukan pelan dari balik celah pintu bilik sebelah.",
+          "gambar": "The high school boy turning around in fear, staring at the closed wooden door of the adjacent toilet cubicle.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "ketukan"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Suara dingin berbisik pelan, \"Kembalikan pulpen kayu berukir itu kepadaku sekarang.\"",
+          "gambar": "Extreme close-up of the dark gap under the toilet cubicle door with shadows swirling inside.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "bisikan"
+          ],
+          "fokus": "bawah",
+          "dialog": {
+            "siapa": "hantu",
+            "kelamin": "pria"
+          }
+        },
+        {
+          "narasi": "Panik luar biasa, aku langsung berlari mundur menuju ke arah pintu keluar toilet.",
+          "gambar": "The high school boy running frantically back towards the restroom exit door in full panic.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_right",
+          "efek": [
+            "shake"
+          ],
+          "suara": [
+            "langkah"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Namun gagang pintu utama toilet mendadak terkunci rapat dari luar dan tak bisa diputar.",
+          "gambar": "The boy's hand frantically rattling the locked metal door handle of the restroom exit.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "shake"
+          ],
+          "suara": [
+            "pintu"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Dari celah bawah bilik, muncul tangan pucat merayap memegang pulpen merah milikku!",
+          "gambar": "Close-up shot of a grey elongated pale hand creeping out from under the stall door, clutching the boy's red pen tightly.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "kaget"
+          ],
+          "suara": [
+            "pukulan"
+          ],
+          "fokus": "bawah",
+          "dialog": null
+        }
+      ]
+    },
+    {
+      "pertanyaan": "Berani tidak menatap cermin toilet sekolah sendirian di sore hari?",
+      "caption": "Pesan di HP memperingatkannya, tapi segalanya sudah terlambat!",
+      "hashtag": [
+        "#ceritaseram",
+        "#hororsekolah",
+        "#cerminhoror",
+        "#misteri"
+      ],
+      "adegan": [
+        {
+          "narasi": "Lanjutan kemarin, tangan pucat di celah bilik itu mendadak bergerak sangat cepat.",
+          "gambar": "The grey pale hand under the toilet cubicle door moving aggressively across the floor tiles.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "shake"
+          ],
+          "suara": [
+            "langkah"
+          ],
+          "fokus": "bawah",
+          "dialog": null
+        },
+        {
+          "narasi": "Tangan kelabu itu merayap di lantai sambil memegang erat pulpen merah milikku.",
+          "gambar": "The unsettling long pale fingers dragging the red pen across the damp bathroom floor towards the protagonist.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "pan_down",
+          "efek": [],
+          "suara": [],
+          "fokus": "bawah",
+          "dialog": null
+        },
+        {
+          "narasi": "Aku spontan melemparkan pulpen kayu antik ke celah pintu bilik tersebut.",
+          "gambar": "The high school boy throwing the wooden antique pen towards the dark gap under the stall door.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Seketika suara mendesis berhenti dan suasana di dalam toilet menjadi sunyi mencekam.",
+          "gambar": "The dim restroom standing completely quiet, dark shadows lingering near the closed cubicle doors.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_out",
+          "efek": [
+            "flicker"
+          ],
+          "suara": [
+            "detak"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Tiba-tiba HP di saku celana seragamku bergetar hebat menerima sebuah pesan masuk.",
+          "gambar": "The high school boy reaching into his pocket for his glowing phone. Behind his back in the dim background shadow, a dark tall silhouette with long hair stands unmoving.",
+          "tokoh": true,
+          "petunjuk": true,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "getar_hp"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Aku membukanya dan melihat pesan dari nomor tak dikenal berbunyi pendek.",
+          "gambar": "Close-up of a smartphone screen lit up in the darkness showing a text message from an unknown sender.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Pesan misterius itu berbunyi, \"Jangan sekali-kali kamu menatap kaca cermin wastafel.\"",
+          "gambar": "Shot of the glowing smartphone screen displaying the short warning message in black background.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Karena refleks ketakutan, kepala mataku justru langsung mendongak menatap cermin besar wastafel.",
+          "gambar": "The terrified high school boy slowly raising his head to look up into the dirty bathroom mirror.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_up",
+          "efek": [],
+          "suara": [
+            "detak"
+          ],
+          "fokus": "atas",
+          "dialog": null
+        },
+        {
+          "narasi": "Pantulan cermin menampilkan sosok diriku sedang tersenyum lebar dengan mata hitam polos.",
+          "gambar": "In the mirror reflection, the boy's reflection has an unnervingly wide grin and completely pitch-black eyes.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "flicker"
+          ],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Sosok kembaran di dalam cermin itu tampak masih memegang pulpen kayu antik tadi.",
+          "gambar": "Medium close-up of the mirror reflection showing the evil doppelganger holding up the antique carved wooden pen.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Padahal tanganku sendiri di dunia nyata sama sekali tidak sedang memegang apa pun.",
+          "gambar": "Split view comparing the real boy's empty open palm with the mirror reflection holding the wooden pen.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "bawah",
+          "dialog": null
+        },
+        {
+          "narasi": "Sosok di cermin mendadak menggedor kaca dari dalam sambil tertawa tanpa suara!",
+          "gambar": "Close-up of the evil mirror reflection slamming both hands hard against the inside of the mirror glass.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "kaget"
+          ],
+          "suara": [
+            "kaca"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        }
+      ]
+    },
+    {
+      "pertanyaan": "Apakah kamu yakin bayangan di cermin itu benar-benar dirimu?",
+      "caption": "Klimaks mengerikan! Siapa sebenarnya yang berhasil keluar dari toilet itu?",
+      "hashtag": [
+        "#twistending",
+        "#hororindonesia",
+        "#seram",
+        "#alurbeda"
+      ],
+      "adegan": [
+        {
+          "narasi": "Lanjutan kemarin, kaca cermin wastafel itu retak menjalar akibat gedoran dari dalam.",
+          "gambar": "Spiderweb cracks rapidly spreading across the large bathroom mirror glass surface.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "flicker"
+          ],
+          "suara": [
+            "kaca"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Aku panik lalu menendang pintu keluar toilet sekuat tenaga hingga terbuka lebar.",
+          "gambar": "The high school boy kicking the exit door hard, forcing it burst open into the school corridor.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_out",
+          "efek": [
+            "shake"
+          ],
+          "suara": [
+            "pintu"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Tanpa menengok belakang, aku berlari kencang menuruni tangga menuju ke luar sekolah.",
+          "gambar": "The boy sprinting down the dark stairwell of the school building, filled with sheer terror.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_down",
+          "efek": [],
+          "suara": [
+            "langkah"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Napas terengah-engah, aku akhirnya sampai di rumah dan masuk ke dalam kamar.",
+          "gambar": "The high school boy collapsing onto his bedroom floor at home, breathing heavily in dusk light.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "detak"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Aku mencoba menenangkan diri di atas kasur sambil mengunci pintu kamar rapat-rapat.",
+          "gambar": "The high school boy sitting on his bed in his dimly lit bedroom. Under the bed frame in the shadow, a grey pale hand with elongated fingers reaches out slightly into the floor light.",
+          "tokoh": true,
+          "petunjuk": true,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "bawah",
+          "dialog": null
+        },
+        {
+          "narasi": "Tak lama kemudian, ibuku masuk membawa segelas air putih hangat untukku.",
+          "gambar": "A middle-aged Indonesian woman in simple home clothing entering the bedroom holding a glass of water.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "pintu"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Ibu tersenyum lalu berkata, \"Bapak penjaga sekolah mengembalikan barangmu yang tertinggal.\"",
+          "gambar": "The mother smiling warmly as she holds out a red plastic ballpoint pen.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": {
+            "siapa": "orang",
+            "kelamin": "wanita"
+          }
+        },
+        {
+          "narasi": "Ibu meletakkan pulpen merah milikku yang ada ukiran nama di atas meja.",
+          "gambar": "Close-up of the red ballpoint pen with RIAN engraved on it sitting on the bedroom wooden desk.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Aku melongo kaget karena pulpen merah itu padahal berada di toilet sekolah.",
+          "gambar": "The high school boy staring wide-eyed in utter shock at the red pen resting on his desk.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "detak"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Saat aku melihat ke arah cermin meja belajar, jantungku serasa berhenti berdetak.",
+          "gambar": "The boy slowly turning his head toward the small mirror sitting on his bedroom study desk.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_right",
+          "efek": [],
+          "suara": [
+            "detak"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Bayanganku di cermin memegang pulpen merah, sedangkan tanganku memegang pulpen kayu antik!",
+          "gambar": "Extreme close-up comparison: in the desk mirror reflection the boy holds the red pen, but in real life his actual right hand is clutching the antique carved wooden pen.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "flicker"
+          ],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Ibu berbisik dingin di belakangku, \"Sebenarnya kamu yang di luar atau di dalam?\"",
+          "gambar": "Close-up of the mother standing close behind him with a creepy motionless expression and an unnaturally wide smile.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "kaget"
+          ],
+          "suara": [
+            "bisikan"
+          ],
+          "fokus": "atas",
+          "dialog": {
+            "siapa": "hantu",
+            "kelamin": "wanita"
+          }
+        }
+      ]
+    }
+  ],
+  "tema": "toilet sekolah lantai tiga"
+}
