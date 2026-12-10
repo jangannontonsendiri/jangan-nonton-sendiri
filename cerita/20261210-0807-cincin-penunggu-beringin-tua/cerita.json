@@ -1,0 +1,497 @@
+{
+  "judul": "Cincin Penunggu Beringin Tua",
+  "suasana": "sunyi",
+  "tokoh_utama": "A 24-year-old Indonesian man with short messy black hair, wearing a dark green windbreaker jacket and denim jeans.",
+  "part": [
+    {
+      "pertanyaan": "Kalau kalian menemukan barang unik di pohon tua, bakal diambil nggak?",
+      "caption": "Jangan pernah asal ambil barang yang tergeletak di bawah pohon beringin ujung kampung... akibatnya fatal!",
+      "hashtag": [
+        "#ceritahoror",
+        "#hororindonesia",
+        "#pohonberingin",
+        "#kisahnyata",
+        "#misteri"
+      ],
+      "adegan": [
+        {
+          "narasi": "Jangan pernah mengambil benda mengkilap yang tergeletak di dekat akar beringin tua.",
+          "gambar": "A large ancient banyan tree with massive hanging roots at the edge of a quiet village road at night under dim streetlight.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Tadi malam kunci motorku terjatuh tepat di bawah banyan besar ujung kampung.",
+          "gambar": "A young Indonesian man in a dark green jacket crouching down on the dirt road, searching near thick tangled tree roots.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_down",
+          "efek": [],
+          "suara": [],
+          "fokus": "bawah",
+          "dialog": null
+        },
+        {
+          "narasi": "Saat meraba tanah basah, jemariku menyentuh sebuah cincin perak berukir tiga garis.",
+          "gambar": "Close-up of a hand picking up a shiny silver metal ring with three engraved vertical lines from wet muddy ground.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Kunci kuambil, lalu cincin unik itu kupasang di ibu jari tangan kananku.",
+          "gambar": "Close-up of the young man slipping the silver ring onto his right thumb. Deep in the dark background hollow of the banyan tree, two faint white eye-like spots glow subtly.",
+          "tokoh": true,
+          "petunjuk": true,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Sesampainya di rumah, lampu teras kedip-kedip dan kipas angin kamar mendadak mati.",
+          "gambar": "Inside a modest bedroom, a ceiling fan comes to a halt while a porch light visible outside the doorway flickers erratically.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_left",
+          "efek": [
+            "flicker"
+          ],
+          "suara": [],
+          "fokus": "kiri",
+          "dialog": null
+        },
+        {
+          "narasi": "Ponsel di meja bergetar, menampilkan notifikasi pesan dari nomor tidak dikenal.",
+          "gambar": "A smartphone lying on a wooden desk lights up with a glowing screen notification in a dark room.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "getar_hp"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Ibu tiba-tiba memanggil dari balik pintu, \"Nanti kembalikan cincin penunggu pohon itu.\"",
+          "gambar": "A wooden bedroom door slightly ajar with a tall shadow standing outside in the dimly lit hallway.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "bisikan"
+          ],
+          "fokus": "tengah",
+          "dialog": {
+            "siapa": "orang",
+            "kelamin": "wanita"
+          }
+        },
+        {
+          "narasi": "Aku tersentak kaget, lalu bau tanah basah mendadak memenuhi seluruh udara kamar.",
+          "gambar": "Close-up of the young man looking startled and pale, looking back toward his bedroom window in fear.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "detak"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Suara gesekan kayu keras terdengar sangat jelas dari luar jendela lantai dua.",
+          "gambar": "A bedroom window at night, dark wooden textures scraping softly against the glass pane from the exterior.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "pan_up",
+          "efek": [],
+          "suara": [
+            "ketukan"
+          ],
+          "fokus": "kanan",
+          "dialog": null
+        },
+        {
+          "narasi": "Aku membeberkan gorden dan memberanikan diri mengintip kegelapan di luar sana.",
+          "gambar": "The young man pulling back a blue cloth curtain with a hesitant look on his face, gazing out the glass window.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Akar beringin raksasa ternyata sudah merayap naik dan melilit seluruh dinding kamarku!",
+          "gambar": "Extreme close-up outside the bedroom window showing thick, dark banyan tree roots tightly wrapping around the exterior house wall and window glass.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "kaget",
+            "shake"
+          ],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        }
+      ]
+    },
+    {
+      "pertanyaan": "Kira-kira apa yang bakal terjadi kalau 3 cincin itu terkumpul?",
+      "caption": "Akar pohon beringin mengejar sampai ke rumah! Ternyata cincin itu bukan perhiasan biasa...",
+      "hashtag": [
+        "#ceritahoror",
+        "#banyan",
+        "#urbanlegend",
+        "#misterindonesia",
+        "#creepy"
+      ],
+      "adegan": [
+        {
+          "narasi": "Lanjutan... akar beringin itu terus merayap tajam menembus sela-sela kaca jendelaku.",
+          "gambar": "Thick vine-like wooden roots breaking slowly through the corner gaps of a glass window frame into a dark room.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "kaca"
+          ],
+          "fokus": "atas",
+          "dialog": null
+        },
+        {
+          "narasi": "Ibu jari kananku terasa panas membakar seperti ditindih bongkahan batu bara membara.",
+          "gambar": "Close-up of the young man's right thumb with the silver ring glowing red-hot against his skin.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "detak"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Tanpa berpikir panjang, aku mengambil kunci motor dan berlari menuju ujung kampung.",
+          "gambar": "The young man frantically rushing out of his front house door into the dark misty night street.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_left",
+          "efek": [],
+          "suara": [
+            "langkah",
+            "pintu"
+          ],
+          "fokus": "kiri",
+          "dialog": null
+        },
+        {
+          "narasi": "Kabut tebal mendadak menyelimuti jalanan desa yang sepi dan amat mencekam ini.",
+          "gambar": "A lonely rural asphalt road engulfed in heavy grey fog under dark swaying trees at night.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_right",
+          "efek": [
+            "kabut"
+          ],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Di tengah jalan, mesin motorku mendadak mati total persis di depan beringin.",
+          "gambar": "A small motorcycle stopped on the road right in front of the colossal black banyan tree shrouded in fog.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "kabut"
+          ],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Suara tawa pelan terdengar melayang dari atas dahan pohon beringin yang rimbun.",
+          "gambar": "Looking up at the dense canopy of the massive banyan tree. High up among the thick leaves, a sinister silhouette of a pale face with no features peeks downward silently.",
+          "tokoh": false,
+          "petunjuk": true,
+          "gerak": "pan_up",
+          "efek": [
+            "kabut"
+          ],
+          "suara": [
+            "bisikan"
+          ],
+          "fokus": "atas",
+          "dialog": null
+        },
+        {
+          "narasi": "Sosok tinggi kurus berambut akar perlahan turun merayap membelakangi batang pohon besar.",
+          "gambar": "A tall, unnaturally thin humanoid figure covered in wood bark and long root hair crawling upside down on the tree trunk.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_down",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Wajahnya tidak berbingkai, hanya ada tiga lubang gelap di tempat mata dan mulutnya.",
+          "gambar": "Close-up of the creature's blank wooden face, having three hollow black voids instead of facial features.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "shake"
+          ],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Sosok itu mengulurkan jemarinya yang panjang menggeletar tepat ke arah wajahku.",
+          "gambar": "A long, gnarled wooden hand with elongated root fingers extending directly toward the viewer.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Di dua jarinya yang lain, sudah terpasang dua cincin perak bergaris serupa!",
+          "gambar": "Extreme close-up of the creature's wooden hand showing two identical silver rings with three engraved lines worn on its index and middle fingers.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Dia berbisik sangat nyaring, \"Berikan cincin ketigaku sekarang juga!\"",
+          "gambar": "Close-up of the terrifying wooden creature leaning extremely close, its hollow mouth gaping open wide.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "kaget"
+          ],
+          "suara": [
+            "bisikan"
+          ],
+          "fokus": "tengah",
+          "dialog": {
+            "siapa": "hantu",
+            "kelamin": "pria"
+          }
+        },
+        {
+          "narasi": "Tangan kayu itu memanjang cepat dan mencengkeram erat leher jaket hijau milikku!",
+          "gambar": "The long wooden root hand grabbing tightly onto the young man's green jacket collar near his throat.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "shake"
+          ],
+          "suara": [
+            "pukulan"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        }
+      ]
+    },
+    {
+      "pertanyaan": "Menurut kalian, apa yang terjadi sama tokoh utama di akhir cerita?",
+      "caption": "Jangan pernah melempar barang ke dalam pohon beringin tua... Twist di akhir bikin merinding!",
+      "hashtag": [
+        "#ceritahoror",
+        "#twist",
+        "#penunggupohon",
+        "#hororindonesia",
+        "#ending"
+      ],
+      "adegan": [
+        {
+          "narasi": "Lanjutan... cengkeraman tangan kayu itu terasa makin mencekik leher dan menghimpit dadaku.",
+          "gambar": "The young man struggling in panic as the wooden hand grips his collar under foggy night lighting.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "detak"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Aku nekat mencabut cincin perak itu dari jemariku dengan sekuat tenaga.",
+          "gambar": "Close-up of the young man violently pulling the red-hot silver ring off his thumb with his left hand.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Cincin itu kulempar sekuat-kuatnya ke dalam lubang gelap di tengah batang beringin.",
+          "gambar": "The young man throwing the shiny silver ring directly into a dark hollow hole in the banyan tree trunk.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_right",
+          "efek": [],
+          "suara": [],
+          "fokus": "kanan",
+          "dialog": null
+        },
+        {
+          "narasi": "Sosok tinggi itu seketika menjerit melengking dan melompat masuk menembus lubang pohon.",
+          "gambar": "The tall wooden creature contorting wildly and plunging backward into the dark tree hollow.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "shake"
+          ],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Akar-akar yang mengepung jalanan langsung menyusut cepat dan menghilang tanpa sisa.",
+          "gambar": "The sprawling banyan tree roots retracting rapidly into the soil on the quiet misty road.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_out",
+          "efek": [
+            "kabut"
+          ],
+          "suara": [],
+          "fokus": "bawah",
+          "dialog": null
+        },
+        {
+          "narasi": "Tanpa menoleh lagi, aku menuntun motor dan berlari ketakutan menuju rumahku.",
+          "gambar": "The young man hurriedly pushing his motorcycle down the dimly lit village alleyway away from the tree.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_left",
+          "efek": [],
+          "suara": [
+            "langkah"
+          ],
+          "fokus": "kiri",
+          "dialog": null
+        },
+        {
+          "narasi": "Sampai di kamar, aku mengunci pintu rapat-rapat sambil menetralkan napas yang memburu.",
+          "gambar": "The young man leaning his back against his closed wooden bedroom door, panting heavily in relief.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "pintu"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Aku merasa lega karena berpikir bahaya besar telah berhasil kulewati malam ini.",
+          "gambar": "The young man resting his head against the door. In his faint reflection on the dark window glass nearby, small root-like tendrils are subtly sprouting beneath his collar.",
+          "tokoh": true,
+          "petunjuk": true,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Namun, saat melepaskan jaket, ibu jari kananku mendadak terasa makin keras dan kaku.",
+          "gambar": "Close-up of the young man taking off his green jacket, staring down at his right hand with a horrified expression.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "bawah",
+          "dialog": null
+        },
+        {
+          "narasi": "Kulit ibu jariku berubah cokelat tua berlapis serat kayu keras yang terus menjalar.",
+          "gambar": "Extreme close-up of the thumb turning into dark brown rigid tree bark, root fibers spreading down toward his wrist.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "shake"
+          ],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Cincin tadi ternyata bukan perhiasan biasa, melainkan benih akar penunggu beringin tua.",
+          "gambar": "The young man staring in pure terror at his hand which is now halfway transformed into wooden banyan roots.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "kaget"
+          ],
+          "suara": [
+            "detak"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Suara bisikan halus kembali terdengar di telingaku, \"Terima kasih sudah menggantikanku.\"",
+          "gambar": "Close-up of the young man's terrified eye as a eerie wooden shadow creeps up behind him in the dark room.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "bisikan"
+          ],
+          "fokus": "tengah",
+          "dialog": {
+            "siapa": "hantu",
+            "kelamin": "pria"
+          }
+        }
+      ]
+    }
+  ],
+  "tema": "penunggu pohon beringin besar di ujung kampung"
+}
