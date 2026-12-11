@@ -1,0 +1,523 @@
+{
+  "judul": "Stempel Pasar Malam Gaib",
+  "suasana": "sunyi",
+  "tokoh_utama": "A 22-year-old Indonesian young man, short black hair, wearing a dark green hoodie and dark jeans, clean-shaven face",
+  "part": [
+    {
+      "pertanyaan": "Pernahkah kamu menemukan pasar malam yang mendadak ada di daerahmu?",
+      "caption": "Jangan sembarangan terima stempel di pasar malam dadakan yang baru muncul...",
+      "hashtag": [
+        "#ceritahoror",
+        "#pasarmalam",
+        "#hororindonesia",
+        "#creepy"
+      ],
+      "adegan": [
+        {
+          "narasi": "Jangan pernah beli jajanan di pasar malam kalau penjualnya tidak pernah mengedipkan mata.",
+          "gambar": "An eerie night market entrance with colorful lights flickering dimly in the darkness, creepy atmosphere.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "flicker"
+          ],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Malam itu, lapangan kosong dekat rumahku mendadak penuh dengan deretan lampu pasar malam.",
+          "gambar": "A 22-year-old Indonesian young man wearing a dark green hoodie looking at a bright pop-up night market in an empty lot.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_right",
+          "efek": [],
+          "suara": [
+            "langkah"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Penasaran, aku masuk dan berniat membeli arum manis di stan paling depan.",
+          "gambar": "The young man approaching a wooden cotton candy stall with a red bulb overhead.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "langkah"
+          ],
+          "fokus": "kiri",
+          "dialog": null
+        },
+        {
+          "narasi": "Penjualnya bapak-bapak berkemeja lusuh yang berdiri sangat kaku di balik gerobak.",
+          "gambar": "A middle-aged vendor in a shabby shirt standing completely motionless behind a cotton candy cart, staring blankly.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "pan_up",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Setelah aku bayar, bapak itu memberikan stempel merah berbentuk melati di pergelangan tanganku.",
+          "gambar": "Close-up of the pale vendor stamping a red flower ink mark onto the young man's left wrist.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "bawah",
+          "dialog": null
+        },
+        {
+          "narasi": "Bapak itu berbisik pelan, \"Ini tanda bukti kamu pengunjung resmi kami.\"",
+          "gambar": "Close-up of the pale vendor leaning forward with an unreadable cold expression.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "bisikan"
+          ],
+          "fokus": "tengah",
+          "dialog": {
+            "siapa": "orang",
+            "kelamin": "pria"
+          }
+        },
+        {
+          "narasi": "Aku heran, tapi tetap berjalan mengelilingi area wahana bianglala yang berputar lambat.",
+          "gambar": "The young man walking past a large Ferris wheel spinning slowly under dim red lights.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_left",
+          "efek": [],
+          "suara": [
+            "langkah"
+          ],
+          "fokus": "atas",
+          "dialog": null
+        },
+        {
+          "narasi": "Di sana, aku sadar suasana sangat hening tanpa suara musik atau keramaian.",
+          "gambar": "A crowd of shadow-like visitors standing completely motionless in the dim night market grounds.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_out",
+          "efek": [
+            "kabut"
+          ],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Aku mengeluarkan ponsel untuk merekam video suasana pasar malam yang aneh ini.",
+          "gambar": "The young man holding up his smartphone screen recording the eerie silent night market.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Lewat layar ponsel, aku melihat penjual arum manis tadi masih menatapku dari kejauhan.",
+          "gambar": "Smartphone screen display showing the night market. In the dark background corner behind a wooden post, a tall pale creature with long thin limbs is crawling upside down on a game booth roof.",
+          "tokoh": true,
+          "petunjuk": true,
+          "gerak": "zoom_in",
+          "efek": [
+            "flicker"
+          ],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Saat aku perbesar kameranya, wajah bapak itu ternyata tidak memiliki hidung dan mulut.",
+          "gambar": "Extreme close-up of the phone camera screen displaying the vendor's face which is completely flat and featureless with smooth pale skin.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "shake"
+          ],
+          "suara": [
+            "detak"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Aku menurunkan ponselku, dan tiba-tiba wajah tanpa fitur itu sudah ada di depanku!",
+          "gambar": "Terrifying close-up jumpscare of the smooth featureless face hovering inches away right in front of the camera.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "kaget",
+            "shake"
+          ],
+          "suara": [
+            "detak"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        }
+      ]
+    },
+    {
+      "pertanyaan": "Menurut kalian, apa arti stempel merah di pergelangan tangan Rian?",
+      "caption": "Stempel itu ternyata bukan cuma sekadar tanda masuk biasa...",
+      "hashtag": [
+        "#ceritahoror",
+        "#pasarmalam",
+        "#misteri",
+        "#viral"
+      ],
+      "adegan": [
+        {
+          "narasi": "Lanjutan... aku langsung mundur ketakutan sambil menjerit keras-keras di tengah kerumunan orang.",
+          "gambar": "The young man stumbling backward in panic among stiff, frozen market visitors.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_out",
+          "efek": [
+            "shake"
+          ],
+          "suara": [
+            "detak"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Anehnya, tidak ada satu pun pengunjung yang menoleh atau peduli padaku.",
+          "gambar": "The young man amidst motionless visitors who all stare blankly straight ahead without moving.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_right",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Aku mencoba menepuk pundak seorang wanita di depanku untuk minta bantuan.",
+          "gambar": "The young man reaching out his hand to touch the shoulder of a woman in a floral dress.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "kiri",
+          "dialog": null
+        },
+        {
+          "narasi": "Saat dia berbalik, badannya kaku dan matanya melotot putih tanpa biji mata.",
+          "gambar": "Close-up of a female figure turning around, her skin pale grey and her eyes solid glowing white without pupils.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "kaget"
+          ],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Sontak aku berlari kencang menuju pintu keluar pasar malam yang dijaga dua pria.",
+          "gambar": "The young man sprinting desperately towards the wooden exit archway illuminated by red lanterns.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_left",
+          "efek": [],
+          "suara": [
+            "langkah"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Pria penjaga gerbang menahanku dan berkata, \"Kamu belum bisa pulang malam ini.\"",
+          "gambar": "A tall sinister guard wearing a dark traditional hat standing in the way with a cold stern face.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "bisikan"
+          ],
+          "fokus": "tengah",
+          "dialog": {
+            "siapa": "orang",
+            "kelamin": "pria"
+          }
+        },
+        {
+          "narasi": "Aku berteriak panik, \"Kenapa? Aku cuma mau keluar dari tempat gila ini!\"",
+          "gambar": "The young man shouting in frustration and terror at the tall gatekeeper.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": {
+            "siapa": "orang",
+            "kelamin": "pria"
+          }
+        },
+        {
+          "narasi": "Penjaga itu menunjuk ke arah pergelangan tanganku yang tertempel stempel merah tadi.",
+          "gambar": "The guard pointing down at the young man's left wrist. In the dark gap between bamboo fence posts in the lower background, a pale gaunt hand with six unnatural fingers is creeping out.",
+          "tokoh": true,
+          "petunjuk": true,
+          "gerak": "pan_down",
+          "efek": [],
+          "suara": [],
+          "fokus": "bawah",
+          "dialog": null
+        },
+        {
+          "narasi": "Stempel melati itu mendadak terasa sangat panas seperti besi membara membakar kulitku.",
+          "gambar": "Close-up of the young man gripping his glowing red wrist in extreme pain, faint smoke curling up.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "flicker"
+          ],
+          "suara": [
+            "detak"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Penjaga itu tersenyum lebar dan berbisik, \"Tanda itu artinya kamu sudah dibeli.\"",
+          "gambar": "Close-up of the guard's mouth twisting into an unnaturally wide smile showing dark gaps.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "bisikan"
+          ],
+          "fokus": "tengah",
+          "dialog": {
+            "siapa": "hantu",
+            "kelamin": "pria"
+          }
+        },
+        {
+          "narasi": "Aku melihat pergelangan tanganku, bekas stempel itu berubah jadi ukiran daging berhuruf 'DIBELI'.",
+          "gambar": "Extreme close-up of the wrist where the flesh is branded with a raised reddish scar forming the Indonesian word DIBELI.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Seketika seluruh pengunjung pasar malam memutar kepala mereka ke arahku secara bersamaan!",
+          "gambar": "Wide terrifying shot of dozens of pale night market visitors turning their heads unnaturally 180 degrees directly toward the camera with wide dead eyes.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "kaget",
+            "shake"
+          ],
+          "suara": [
+            "detak"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        }
+      ]
+    },
+    {
+      "pertanyaan": "Apakah kamu akan langsung kabur jika melihat pasar malam ini?",
+      "caption": "Ternyata aku bukan sekadar pengunjung biasa di sana...",
+      "hashtag": [
+        "#ceritahoror",
+        "#pasarmalam",
+        "#misterimalam",
+        "#twist"
+      ],
+      "adegan": [
+        {
+          "narasi": "Lanjutan... seluruh pengunjung mulai melangkah patah-patah mendekatiku dengan wajah polos tanpa ekspresi.",
+          "gambar": "Dozens of pale eerie visitors advancing with jerky mannequin movements toward the young man.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_up",
+          "efek": [
+            "kabut"
+          ],
+          "suara": [
+            "langkah"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Aku nekat menerobos pagar bambu di samping stan permainan ketangkasan.",
+          "gambar": "The young man crashing forcefully through a bamboo side fence into the dark outer brush.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "shake"
+          ],
+          "suara": [
+            "pukulan"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Sambil menahan sakit di lengan, aku berlari sekuat tenaga menyusuri jalanan gelap.",
+          "gambar": "The young man sprinting along a dark unlit rural road, holding his burned wrist.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_right",
+          "efek": [],
+          "suara": [
+            "langkah"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Tiba-tiba lampu pasar malam mati total dan suasana menjadi sangat sunyi.",
+          "gambar": "The distant lights of the night market instantly shutting off into complete pitch black darkness.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_out",
+          "efek": [
+            "flicker"
+          ],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Saat aku menoleh ke belakang, lapangan itu sudah kembali menjadi semak belukar.",
+          "gambar": "The young man stopping and looking back at a dark overgrown grassy field with no structures left.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_left",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Pasar malam dan semua pengunjung gaib itu hilang tanpa sisa dalam sekejap.",
+          "gambar": "Wide shot of the empty quiet field under a starry dark night sky.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_out",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Aku menghembuskan napas lega dan langsung pulang ke rumah dengan motor.",
+          "gambar": "The young man riding his motorcycle home under dim suburban streetlights.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "pan_right",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Di kamar, aku bergegas mencuci lengan kiriku di wastafel memakai sabun.",
+          "gambar": "The young man washing his left wrist under running tap water in a bathroom mirror reflection. In the dark reflection of the open bathroom doorway behind him, a smooth plastic mannequin hand is gripping the doorframe.",
+          "tokoh": true,
+          "petunjuk": true,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [
+            "kaca"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Tiba-tiba ponselku bergetar menyalakan notifikasi transaksi dari aplikasi dompet digital.",
+          "gambar": "A smartphone lying on a wooden desk glowing bright green with a pop-up alert banner.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "flicker"
+          ],
+          "suara": [
+            "getar_hp"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Layar ponsel menampilkan tulisan pesan: \"Pembayaran berhasil untuk pembelian tubuh manusia.\"",
+          "gambar": "Close-up of the phone screen showing a payment notification with bold Indonesian text confirming a human body transaction.",
+          "tokoh": false,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": {
+            "siapa": "orang",
+            "kelamin": "pria"
+          }
+        },
+        {
+          "narasi": "Aku mengaca di cermin, kulit lengan kiriku berubah menjadi plastik licin seperti manekin.",
+          "gambar": "Close-up of the young man looking at his arm in horror; his skin has turned smooth, shiny pale plastic with joint lines like a display mannequin.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "kaget"
+          ],
+          "suara": [],
+          "fokus": "tengah",
+          "dialog": null
+        },
+        {
+          "narasi": "Perlahan-lahan rasa kaku itu menjalar naik ke leher dan mulutku terkunci rapat.",
+          "gambar": "Terrifying close-up of the young man's face turning into featureless hard plastic as his mouth fuses completely shut while his eyes scream in terror.",
+          "tokoh": true,
+          "petunjuk": false,
+          "gerak": "zoom_in",
+          "efek": [
+            "shake"
+          ],
+          "suara": [
+            "detak"
+          ],
+          "fokus": "tengah",
+          "dialog": null
+        }
+      ]
+    }
+  ],
+  "tema": "pasar malam yang muncul hanya satu malam"
+}
